@@ -8,6 +8,10 @@ All notable changes to this repository. Format: [Keep a Changelog](https://keepa
 
 - Extracted from the NEXORA monorepo on 2026-11-14 with the git history of the CodeAtlas, ArchLens and shared-package paths. CVForge, its database setup and its screenshots were removed; root configuration, CI, docker compose, README, CLAUDE.md, CONTRIBUTING and SECURITY now cover CodeAtlas and ArchLens only. The ArchLens bundle was rebuilt, because the NEXORA build had picked up `source-map-support` through a CVForge dependency hoisted into the workspace.
 
+### Business planning (2026-11-28)
+
+- `docs/business/`: Business Plan, Expansion Plan and Production Readiness Feature Plan (drafts for founder approval), with an index that points to the existing PRD and TDD; production readiness gap analysis in `docs/audit/`.
+
 ### Legal and licensing (2026-11-15)
 
 - Legal and licensing review, not legal advice: `docs/legal/LEGAL_REVIEW.md` (LR-01 to LR-13).
